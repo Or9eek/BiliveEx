@@ -14,6 +14,8 @@
 // @connect      api.live.bilibili.com
 // @connect      api.bilibili.com
 // @connect      api.hguofichp.cn
+// @updateURL    https://github.com/Or9eek/BiliveEx/raw/refs/heads/main/BiliveEx.user.js
+// @downloadURL  https://github.com/Or9eek/BiliveEx/raw/refs/heads/main/BiliveEx.user.js
 // ==/UserScript==
 
 (function () {
