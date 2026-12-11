@@ -4,7 +4,7 @@
 ## 安装方式
 
 1. 安装浏览器脚本管理器（推荐 [Tampermonkey](https://www.tampermonkey.net/)、[Violentmonkey](https://violentmonkey.github.io/) 或 [ScriptCat](https://docs.scriptcat.org/)）。
-2. 新建脚本并导入 `BiliveEx.user.js`，保存后刷新 `https://live.bilibili.com/` 直播间页面即可使用。
+2. 新建脚本并导入 `BiliveEx.user.js`，保存后刷新直播间页面即可使用。
 
 ## 功能一览
 
@@ -32,5 +32,4 @@
 ## 隐私与免责声明
 
 - **纯本地存储**：所有配置、发送记录与 SC 历史均仅保存在本地脚本管理器存储中，无任何数据收集或上报。
-- **网络请求说明**：仅向 `api.live.bilibili.com` / `api.bilibili.com` 发起必要的功能请求；仅在手动使用烂梗浮卡时请求 `api.hguofichp.cn`（不附带任何 B 站账号或 Cookie 信息）。
-- 本项目为免费开源的第三方辅助脚本，与 Bilibili 官方无任何关联，仅供个人学习与体验优化使用，请合理遵守平台规则。
+- 本项目仅供个人学习与体验优化使用，请遵守平台规则。
