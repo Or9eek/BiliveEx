@@ -4,7 +4,7 @@
 ## 安装方式
 
 1. 安装浏览器脚本管理器（推荐 [Tampermonkey](https://www.tampermonkey.net/)、[Violentmonkey](https://violentmonkey.github.io/) 或 [ScriptCat](https://docs.scriptcat.org/)）。
-2. 新建脚本并导入 `bilive-helper.user.js`，保存后刷新 `https://live.bilibili.com/` 直播间页面即可使用。
+2. 新建脚本并导入 `BiliveEx.user.js`，保存后刷新 `https://live.bilibili.com/` 直播间页面即可使用。
 
 ## 功能一览
 
